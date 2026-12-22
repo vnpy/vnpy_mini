@@ -1,7 +1,7 @@
 project(
   'vnpy_mini',
   'cpp',
-  version: '1.7.7.0',
+  version: '1.7.7.1',
   license: 'MIT',
   meson_version: '>=1.7.0',
   default_options: [
